@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" alt="PETRYK - one hare. 10 agents.">
+  <img src="petryk-assets/assets/banner.png" alt="PETRYK - one hare. 10 agents.">
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" width="420" alt="PETRYK terminal demo">
+  <img src="petryk-assets/assets/demo.gif" width="420" alt="PETRYK terminal demo">
 </p>
 
 ---
@@ -134,5 +134,5 @@ PETRYK runs on a paper market with synthetic tokens. It does not connect to a wa
 
 ---
 
-<p align="center"><img src="assets/terminal.jpg" width="420" alt="PETRYK terminal"></p>
+<p align="center"><img src="petryk-assets/assets/terminal.jpg" width="420" alt="PETRYK terminal"></p>
 <p align="center"><b>PETRYK · built by RGK</b></p>
